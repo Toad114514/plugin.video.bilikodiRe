@@ -1,11 +1,12 @@
+<div align="center">
+
 # Bilikodi Reborn
 
-<center>
-<img src="https://raw.github.com/Toad114514/plugin.video.bilikodiRe/refs/heads/master/icon.png" width="150" height="150"/>
-我重生了，发现我找不到  
-   kodi的b站客户端了  
+<img src="https://raw.github.com/Toad114514/plugin.video.bilikodiRe/refs/heads/master/icon.png" width="150" height="150"/><br>
+<i>
+我重生了，发现我找不到kodi的b站客户端了<br>
 于是自己手搓这件事<br>
-</center>
+</i>
 
 [![Stars](https://img.shields.io/github/stars/Toad114514/plugin.video.bilikodiRe.svg)](https://github.com/Toad114514/plugin.video.bilikodiRe/status)
 [![Forks](https://img.shields.io/github/forks/Toad114514/plugin.video.bilikodiRe.svg)](https://github.com/Toad114514/plugin.video.bilikodiRe/network/members)
@@ -14,8 +15,11 @@
 [![Python](https://img.shields.io/badge/language-Python%203-blue.svg)](https://www.python.org)  
 ![GitHub Release](https://img.shields.io/github/v/release/Toad114514/plugin.video.bilikodiRe?display_name=release)
 ![GitHub Pre-Release](https://img.shields.io/github/v/release/Toad114514/plugin.video.bilikodiRe?include_prereleases&display_name=release)
+
+</div>
+
 # 简介
-神秘的**非第三方**b站客户端的 Kodi 插件  
+**非第三方**b站客户端的 Kodi 插件  
 Bilikodi 的精神续作（其实是重构版，代码全重写）  
 允许你在kodi上任意浏览b站上的视频  
 支持 Kodi 19 Matrix 及以上
